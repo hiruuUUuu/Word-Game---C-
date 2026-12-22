@@ -1,0 +1,352 @@
+
+--------------------------------------------Prototype.h--------------------------------------------
+
+#pragma once
+#define ASSIGNMENT_2
+
+#include <array>
+#include <string>
+#include <unordered_map>
+#include <vector>
+#include <random>
+
+/*
+	O notation: fill in your time complexities here
+		-	Constructor:	O(n)
+		-	getCity:		O(1)
+		-	checkCity:		O(1) average, O(n) worst case
+		-	markUsed		O(1) average, O(n) worst case
+		-	restart			O(1)
+		-	seed			0(1)
+*/
+
+class Prototype
+{
+public:
+	static constexpr size_t letterCount = 26;
+
+	explicit Prototype(const std::string& filename);
+	Prototype(const Prototype&) = default;
+	Prototype(Prototype&&) = default;
+	Prototype& operator=(const Prototype&) = default;
+	Prototype& operator=(Prototype&&) = default;
+	virtual ~Prototype() = default;
+
+	virtual std::string getCity(char letter) const;
+	virtual bool checkCity(const std::string& city) const;
+	virtual void markUsed(const std::string& city);
+	virtual void restart();
+	void seed(int value);
+
+protected:
+	size_t unusedOn(size_t shelf) const { return unusedCount.at(shelf); }
+	const std::vector<std::string>& citiesOn(size_t shelf) const { return cityLists.at(shelf); }
+
+private:
+	std::array<std::vector<std::string>, letterCount> cityLists;
+	std::array<size_t, letterCount> unusedCount{};
+	std::unordered_map<std::string, size_t> position;
+	mutable std::mt19937 generator;
+};
+
+--------------------------------------------Prototype.cpp--------------------------------------------
+
+#include "Prototype.h"
+#include <cstddef>
+#include <string>
+#include <fstream>
+#include <utility>
+#include <random>
+#include <vector>
+
+namespace
+{
+    bool isLowerLetter(char c)
+    {
+        return c >= 'a' && c <= 'z';
+    }
+
+    size_t shelfOf(char letter)
+    {
+        return static_cast<size_t>(letter - 'a');
+    }
+}
+
+Prototype::Prototype(const std::string& filename) : generator(std::random_device{}())
+{
+    std::ifstream file(filename);
+    std::string line;
+    while (std::getline(file, line))
+    {
+        while (!line.empty() && (line.back() == '\r' || line.back() == ' ' || line.back() == '\t'))
+            line.pop_back();
+        if (line.empty()) continue;
+        if (!isLowerLetter(line.front())) continue;
+        if (position.contains(line)) continue;
+
+        const size_t shelf = shelfOf(line.front());
+        position.emplace(line, cityLists.at(shelf).size());
+        cityLists.at(shelf).push_back(line);
+        unusedCount.at(shelf)++;
+    }
+}
+
+void Prototype::seed(int value)
+
+
+{
+    generator.seed(static_cast<std::mt19937::result_type>(value));
+}
+
+std::string Prototype::getCity(char letter) const
+{
+    if (!isLowerLetter(letter)) return "";
+    const size_t shelf = shelfOf(letter);
+    const size_t available = unusedCount.at(shelf);
+    if (available == 0) return "";
+
+    std::uniform_int_distribution<size_t> pick(0, available - 1);
+    return cityLists.at(shelf).at(pick(generator));
+}
+
+bool Prototype::checkCity(const std::string& city) const
+{
+    const auto found = position.find(city);
+    if (found == position.end()) return false;
+    return found->second < unusedCount.at(shelfOf(city.front()));
+}
+
+void Prototype::markUsed(const std::string& city)
+{
+    if (!checkCity(city)) return;
+
+    const size_t shelf = shelfOf(city.front());
+    std::vector<std::string>& list = cityLists.at(shelf);
+    const size_t pos = position.at(city);
+    const size_t last = unusedCount.at(shelf) - 1;
+
+    std::swap(list.at(pos), list.at(last));
+    position.at(list.at(pos)) = pos;
+    position.at(list.at(last)) = last;
+    unusedCount.at(shelf)--;
+}
+
+void Prototype::restart()
+{
+    for (size_t shelf = 0; shelf < letterCount; shelf++)
+        unusedCount.at(shelf) = cityLists.at(shelf).size();
+}
+
+--------------------------------------------Simulator.h--------------------------------------------
+
+#pragma once
+#include "Prototype.h"
+#include <algorithm>
+#include <chrono>
+#include <limits>
+#include <list>
+#include <random>
+#include <string>
+#include <thread>
+#include <utility>
+#include <vector>
+
+class Simulator
+{
+    std::vector<std::list<std::string>> results;
+
+    static std::list<std::string> playGame(Prototype& game, char start, int seed)
+    {
+        game.restart();
+        game.seed(seed);
+
+        std::list<std::string> words;
+        std::string city = game.getCity(start);
+        while (!city.empty())
+        {
+            game.markUsed(city);
+            words.push_back(city);
+            city = game.getCity(city.back());
+        }
+        return words;
+
+    }
+
+public:
+    std::list<std::string> run(const std::string& file, char start, int seed) const
+    {
+        Prototype game(file);
+        return playGame(game, start, seed);
+    }
+
+    double batch(const std::string& file, int k, int seed)
+    {
+        const auto startTime = std::chrono::steady_clock::now();
+        const size_t count = k > 0 ? static_cast<size_t>(k) : 0;
+
+        std::mt19937 master(static_cast<unsigned int>(seed));
+        std::uniform_int_distribution<int> letterPick(0, static_cast<int>(Prototype::letterCount) - 1);
+        std::uniform_int_distribution<int> seedPick(0, std::numeric_limits<int>::max());
+        std::vector<char> starts(count);
+        std::vector<int> seeds(count);
+        for (size_t i = 0; i < count; ++i)
+        {
+            starts.at(i) = static_cast<char>('a' + letterPick(master));
+            seeds.at(i) = seedPick(master);
+        }
+
+        std::vector<std::list<std::string>> batchResults(count);
+        if (count > 0)
+        {
+            const Prototype base(file);
+            const size_t cores = std::max(1U, std::thread::hardware_concurrency());
+            const size_t threadCount = std::min(cores, count);
+            const size_t chunk = (count + threadCount - 1) / threadCount;
+
+            std::vector<std::thread> workers;
+            for (size_t t = 0; t < threadCount; ++t)
+            {
+                const size_t first = t * chunk;
+                const size_t last = std::min(first + chunk, count);
+                workers.emplace_back([&, first, last]()
+                {
+                    Prototype game = base;
+                    for (size_t i = first; i < last; ++i)
+                        batchResults.at(i) = playGame(game, starts.at(i), seeds.at(i));
+                });
+            }
+            for (std::thread& worker : workers)
+                worker.join();
+        }
+
+        for (std::list<std::string>& oneGame : batchResults)
+            results.push_back(std::move(oneGame));
+
+        const std::chrono::duration<double> elapsed = std::chrono::steady_clock::now() - startTime;
+        return elapsed.count();
+
+    }
+
+    std::vector<std::list<std::string>> getResults() const
+    {
+        return results;
+    }
+};
+
+--------------------------------------------Simulator.cpp--------------------------------------------
+
+#include "Simulator.h"
+
+--------------------------------------------Competition.h--------------------------------------------
+
+#pragma once
+#include "Prototype.h"
+#include <limits>
+
+#define Competition_class Competition
+
+class Competition : public Prototype
+{
+    size_t opponentOptions(char ending, size_t myShelf) const
+    {
+        if (ending < 'a' || ending > 'z') return 0;
+        const auto shelf = static_cast<size_t>(ending - 'a');
+        const size_t options = unusedOn(shelf);
+        return shelf == myShelf ? options - 1 : options;
+    }
+
+public:
+    explicit Competition(const std::string& filename) : Prototype(filename) {}
+
+    std::string getCity(char letter) const override
+    {
+        if (letter < 'a' || letter > 'z') return "";
+        const auto shelf = static_cast<size_t>(letter - 'a');
+        const size_t available = unusedOn(shelf);
+        if (available == 0) return "";
+
+        const std::vector<std::string>& cities = citiesOn(shelf);
+        size_t bestIndex = 0;
+        size_t bestScore = std::numeric_limits<size_t>::max();
+        for (size_t i = 0; i < available; ++i)
+        {
+            const size_t score = opponentOptions(cities.at(i).back(), shelf);
+            if (score < bestScore)
+            {
+                bestScore = score;
+                bestIndex = i;
+                if (score == 0) break;
+            }
+        }
+        return cities.at(bestIndex);
+    }
+};
+
+--------------------------------------------Competition.cpp--------------------------------------------
+
+#include "Competition.h"
+
+--------------------------------------------Sketchbook.cpp--------------------------------------------
+
+//Use this file to do any additional testing of your code
+//Run the code under the 'Sketchbook' configuration
+//This should be most useful when approaching assignment 2
+//The code in this file will not be assessed
+#include "Prototype.h"
+#include "Simulator.h"
+#include "Competition.h"
+#include <iostream>
+
+bool competitionWins(const std::string& file, char start, int seed, bool competitionMoves)
+{
+	Competition smart(file);
+	Prototype simple(file);
+	simple.seed(seed);
+
+	char letter = start;
+	bool smartTurn = competitionMoves;
+	while (true)
+	{
+		const std::string city = smartTurn ? smart.getCity(letter) : simple.getCity(letter);
+		if (city.empty()) return !smartTurn;
+		smart.markUsed(city);
+		simple.markUsed(city);
+		letter = city.back();
+		smartTurn = !smartTurn;
+	}
+}
+
+int main()
+{
+	std::cout << "\n\n\tHello, Sketchbook World!\n\n";
+
+	const std::string file = "Cities.txt";
+
+	//testing 1
+	Simulator sim;
+	const auto first = sim.run(file, 'p',42);
+	const auto second = sim.run(file, 'p', 42);
+	const auto other = sim.run(file, 'p', 43);
+	std::cout << "\tSame seed identical:   " << (first == second) << "\n";
+	std::cout << "\tDifferent seed differs:    " << (first != other) << "\n";
+
+	//testing 2
+	Simulator a;
+	Simulator b;
+	std::cout << "\t1000 games took:       " << a.batch(file, 1000, 7) << " seconds\n";
+	b.batch(file, 1000, 7);
+	std::cout << "\tBatch reproducible:    " << (a.getResults() == b.getResults()) << "\n";
+	std::cout << "\tGames stored:          " << a.getResults().size() << "\n";
+
+	//testing 3
+	int wins = 0;
+	const int games = 1000;
+	for (int g = 0; g < games; ++g)
+	{
+		const char start = static_cast<char>('a' + (g % 26));
+		if (competitionWins(file, start, g, g % 2 == 0)) wins++;
+	}
+	std::cout << "\tCompetition wins:      " << wins << " of" << games << "\n\n";
+
+	return 0;
+}

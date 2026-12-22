@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="CO5625_202425_CLion"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;CMake Files\template\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="Debug">
+				<Option output="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug/Debug" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 Debug"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="Debug/fast">
+				<Option output="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug/Debug" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 Debug/fast"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="Feedback">
+				<Option output="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug/Feedback" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 Feedback"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="Feedback/fast">
+				<Option output="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug/Feedback" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 Feedback/fast"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="Submit">
+				<Option output="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug/Submit" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 Submit"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="Submit/fast">
+				<Option output="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug/Submit" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 Submit/fast"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="Sketchbook">
+				<Option output="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug/Sketchbook" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 Sketchbook"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="Sketchbook/fast">
+				<Option output="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug/Sketchbook" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 Sketchbook/fast"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/home/mike/Documents/Teaching/CO5625/CO5625\ 202425\ CLion\ Apple\ Bugfix/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/Competition.cpp">
+			<Option target="Debug"/>
+			<Option target="Feedback"/>
+			<Option target="Sketchbook"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/Competition.h">
+			<Option target="Debug"/>
+			<Option target="Feedback"/>
+			<Option target="Sketchbook"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/Prototype.cpp">
+			<Option target="Debug"/>
+			<Option target="Feedback"/>
+			<Option target="Sketchbook"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/Prototype.h">
+			<Option target="Debug"/>
+			<Option target="Feedback"/>
+			<Option target="Sketchbook"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/Simulator.cpp">
+			<Option target="Debug"/>
+			<Option target="Feedback"/>
+			<Option target="Sketchbook"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/Simulator.h">
+			<Option target="Debug"/>
+			<Option target="Feedback"/>
+			<Option target="Sketchbook"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/Sketchbook.cpp">
+			<Option target="Sketchbook"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/template/Feedback.cpp">
+			<Option target="Feedback"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/template/Source.cpp">
+			<Option target="Debug"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/template/Submit.cpp">
+			<Option target="Submit"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/Cities.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+		<Unit filename="/home/mike/Documents/Teaching/CO5625/CO5625 202425 CLion Apple Bugfix/template/tests.txt">
+			<Option virtualFolder="CMake Files\template\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

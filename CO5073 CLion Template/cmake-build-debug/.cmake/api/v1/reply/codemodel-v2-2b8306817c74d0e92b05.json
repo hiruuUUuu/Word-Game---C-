@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-b5805d5c08fd3d92def4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CO5625_202425_CLion",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Debug::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Debug-Debug-51c60b17de38ec8cff04.json",
+					"name" : "Debug",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Feedback::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Feedback-Debug-42ea0bb38829535cf0b8.json",
+					"name" : "Feedback",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Sketchbook::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Sketchbook-Debug-6e80dd04bd67dea3fdb4.json",
+					"name" : "Sketchbook",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Submit::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Submit-Debug-6b1d8ade93e65fae785d.json",
+					"name" : "Submit",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+		"source" : "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	}
+}

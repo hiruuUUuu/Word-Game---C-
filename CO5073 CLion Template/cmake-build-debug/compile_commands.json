@@ -1,0 +1,80 @@
+[
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Debug.dir\\template\\Source.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\template\\Source.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/template/Source.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Debug.dir/template/Source.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Debug.dir\\Competition.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Competition.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Competition.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Debug.dir/Competition.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Debug.dir\\Prototype.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Prototype.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Prototype.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Debug.dir/Prototype.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Debug.dir\\Simulator.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Simulator.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Simulator.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Debug.dir/Simulator.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Feedback.dir\\template\\Feedback.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\template\\Feedback.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/template/Feedback.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Feedback.dir/template/Feedback.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Feedback.dir\\Competition.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Competition.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Competition.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Feedback.dir/Competition.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Feedback.dir\\Prototype.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Prototype.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Prototype.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Feedback.dir/Prototype.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Feedback.dir\\Simulator.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Simulator.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Simulator.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Feedback.dir/Simulator.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Submit.dir\\template\\Submit.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\template\\Submit.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/template/Submit.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Submit.dir/template/Submit.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Sketchbook.dir\\Sketchbook.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Sketchbook.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Sketchbook.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Sketchbook.dir/Sketchbook.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Sketchbook.dir\\Competition.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Competition.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Competition.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Sketchbook.dir/Competition.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Sketchbook.dir\\Prototype.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Prototype.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Prototype.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Sketchbook.dir/Prototype.cpp.obj"
+},
+{
+  "directory": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.1\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Sketchbook.dir\\Simulator.cpp.obj -c \"E:\\University of Chester\\C++\\ProjectCLion\\CO5073 CLion Template\\CO5073 CLion Template\\Simulator.cpp\"",
+  "file": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/Simulator.cpp",
+  "output": "E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Sketchbook.dir/Simulator.cpp.obj"
+}
+]

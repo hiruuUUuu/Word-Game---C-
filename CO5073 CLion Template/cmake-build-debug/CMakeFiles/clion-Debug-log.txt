@@ -1,0 +1,4 @@
+"C:\Program Files\JetBrains\CLion 2026.3.0.1\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Program Files/JetBrains/CLion 2026.3.0.1/bin/ninja/win/x64/ninja.exe" -G Ninja -S "E:\University of Chester\C++\ProjectCLion\CO5073 CLion Template\CO5073 CLion Template" -B "E:\University of Chester\C++\ProjectCLion\CO5073 CLion Template\CO5073 CLion Template\cmake-build-debug"
+-- Configuring done (4.0s)
+-- Generating done (1.9s)
+-- Build files have been written to: E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug

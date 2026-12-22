@@ -1,0 +1,6 @@
+E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Debug.dir
+E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Feedback.dir
+E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Submit.dir
+E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/Sketchbook.dir
+E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/edit_cache.dir
+E:/University of Chester/C++/ProjectCLion/CO5073 CLion Template/CO5073 CLion Template/cmake-build-debug/CMakeFiles/rebuild_cache.dir
